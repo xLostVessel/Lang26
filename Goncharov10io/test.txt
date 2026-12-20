@@ -1,0 +1,3 @@
+This is a test file for chapter 10 examples.
+Java supports byte streams and character streams.
+The last line of the file.
